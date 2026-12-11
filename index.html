@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phish or Keep</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section id="screen-start" class="screen active">
+    <h1>Phish or Keep</h1>
+    <p>You will see realistic emails, text messages, login pages, social messages, and delivery notices. For each one, decide whether it is a scam ("Phish") or legitimate ("Keep"). You get instant feedback, and your accuracy is tracked across six techniques. Scenarios go from easiest to hardest.</p>
+    <button id="btn-start" class="btn btn-primary">Start Game</button>
+  </section>
+
+  <section id="screen-game" class="screen">
+    <div id="progress" class="progress"></div>
+    <div id="scenario-card" class="scenario-card"></div>
+    <div id="answer-area">
+      <button id="btn-phish" class="answer-btn phish">Phish</button>
+      <button id="btn-keep" class="answer-btn keep">Keep</button>
+    </div>
+  </section>
+
+  <section id="screen-feedback" class="screen">
+    <div id="feedback-banner" class="banner"></div>
+    <div id="feedback-detail" class="feedback-detail">
+      <ul id="red-flag-list" class="red-flag-list"></ul>
+      <p id="feedback-explanation" class="explanation"></p>
+    </div>
+    <button id="btn-next" class="btn btn-primary">Next</button>
+  </section>
+
+  <section id="screen-results" class="screen">
+    <h2>Results</h2>
+    <p id="final-score" class="final-score"></p>
+    <p id="final-accuracy" class="final-accuracy"></p>
+    <div id="category-breakdown" class="category-breakdown"></div>
+    <p id="weakest-tip" class="weakest-tip"></p>
+    <button id="btn-replay" class="btn btn-primary">Play Again</button>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Normalize line endings in the repo (store LF, check out native on Windows)
+* text=auto
+
+*.bat text eol=crlf
+*.html text
+*.css  text
+*.js   text
+*.json text
+*.md   text
